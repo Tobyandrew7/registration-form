@@ -1,0 +1,51 @@
+body{background-color: #1b1b32;
+color:#f5f6f7;
+height: 100vh;/* the total height of the browser */
+width:100;
+margin:0;
+font-family: tahoma;
+font-size: 16px;}
+
+label{display:block;
+margin:0.5rem 0;}/* 0.5rem means top/bottom while 0 stands for left/right */
+
+h1,p{text-align: center;
+margin:1em auto;}
+
+form{max-width:500px;/* on screen like laptop and wide monitors it won't be wider than 500px */  
+min-width:300px;/* on screens like phone it won't shrink than 300px */
+margin:20px auto;
+width:60vw;
+padding-bottom:2em;}
+
+fieldset{padding:2rem 0;
+border:none;
+border-bottom:2px solid grey ;}
+
+fieldset:last-of-type{border-bottom:none}
+
+input,select,textarea {width:100%;
+margin:10px 0 0 0;
+min-height:2em}
+
+.inline{width: unset;
+margin:0 0.5em 0 0;
+vertical-align:middle;}
+
+input,textarea{background-color: #0a0a23;
+border:2px solid #0a0a23;
+color:#ffffff;}
+
+button[type="submit"]{display:block;
+margin:1em auto;
+width:60%;
+font-size:1.1rem; /*use "rem" when you cant to scale the whole page */
+height:2em; /*use "em" when you want to scale an element alone */
+background-color:#3b3b4f;
+border-color:white;
+color:#ffffff;
+min-width:300px;}
+
+input[type="file"]{padding:1px 2px;}
+
+label a{color:#dfdfe2}
