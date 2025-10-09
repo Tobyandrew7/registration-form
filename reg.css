@@ -1,0 +1,55 @@
+body {
+  background-color: #1b1b32;
+  color: #f5f6f7;
+  font-family: tahoma;
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+}
+
+label {
+  display: block;
+  margin: 0.5rem 0;
+}
+
+h1, p {
+  text-align: center;
+}
+
+form {
+  max-width: 500px;
+  margin: 20px auto;
+  width: 60vw;
+  padding-bottom: 2em;
+}
+
+fieldset {
+  padding: 2rem 0;
+  border: none;
+  border-bottom: 2px solid grey;
+}
+
+fieldset:last-of-type {
+  border-bottom: none;
+}
+
+input, select, textarea {
+  width: 100%;
+  margin: 10px 0;
+  min-height: 2em;
+}
+
+button {
+  display: block;
+  margin: 1em auto;
+  width: 60%;
+  background-color: #3b3b4f;
+  color: #fff;
+  border: 1px solid white;
+  height: 2em;
+  font-size: 1.1rem;
+}
+
+label a {
+  color: #dfdfe2;
+}
